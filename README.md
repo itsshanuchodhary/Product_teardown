@@ -1417,11 +1417,4 @@ broader personalization layer.
 -   [Swiggy FY2025--26
     Results](https://www.swiggy.com/corporate/press-release/swiggys-food-delivery-gov-grew-22-6-yoy-with-inr-1-000-cr-in-adjusted-ebitda-overall-revenue-surges-45-to-inr-6383-cr-losses-narrow-by-inr-281-cr-yoy/)
 
-### Research note
-
-This case study combines publicly available product/company information
-with **PM assumptions and qualitative analysis**.
-
-Any RICE scores, metric targets, user assumptions, and experiment
-parameters are **proposed for this case study and are not presented as
-proprietary Swiggy data**.
+ 
